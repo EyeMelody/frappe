@@ -31,7 +31,7 @@ const active_tab = ref("Unread");
 
 const tab_options = [
 	{ value: "Unread", label: __("Unread") },
-	{ value: "Read", label: __("Read") },
+	{ value: "Read", label: __("Read", null, "Notification status") },
 ];
 
 const notifications = computed(() =>
